@@ -1,0 +1,144 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f4f6f8, #e6e0f8);
+}
+
+.tool-container {
+  max-width: 500px;
+  margin: 80px auto;
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+}
+
+.tool-container:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #6a0dad;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* صندوق الجملة التحفيزية */
+.motivation-box {
+  background: #f8f4ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  color: #550a8d;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* اختيار مدة الجلسة */
+input {
+  width: 70px;
+  padding: 6px 10px;
+  border: 2px solid #6a0dad;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #550a8d;
+  box-shadow: 0 0 8px rgba(106,13,173,0.3);
+}
+
+/* المؤقت */
+.timer {
+  margin: 20px 0;
+}
+
+#time {
+  font-size: 52px;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: bold;
+}
+
+/* مجموعة الزرار */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #6a0dad, #550a8d);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#reward, #sessions {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* روابط Go to Reward و Back to Home */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #6a0dad, #550a8d);
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#backHome {
+  background: linear-gradient(135deg, #888, #555);
+}
+
+#backHome:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .tool-container {
+    margin: 50px 20px;
+    padding: 30px 20px;
+  }
+  h1 { font-size: 28px; }
+  #time { font-size: 42px; }
+  button, .btn { font-size: 14px; padding: 10px 20px; }
+}

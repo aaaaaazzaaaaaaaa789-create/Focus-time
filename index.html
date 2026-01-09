@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Focus Time - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="main-container">
+    <h1>Welcome to Focus Time!</h1>
+
+    <!-- Info Box -->
+    <div class="info-box">
+      <h2>What is Focus Time?</h2>
+      <p>
+        Focus Time is your personal productivity booster. Set your study sessions, stay focused, and earn rewards when your sessions are completed. 
+        It's a simple, fun, and effective way to manage your time and improve your learning habits.
+      </p>
+    </div>
+
+    <!-- Motivation Box -->
+    <div class="main-motivation">
+      <p id="mainQuote">🚀 Welcome to Focus Time! Get ready for unstoppable productivity!</p>
+    </div>
+
+    <!-- Features -->
+    <div class="features-box">
+      <h2>Features:</h2>
+      <ul>
+        <li>📚 Set your focus session duration</li>
+        <li>⏱ Track your time with a live timer</li>
+        <li>🎉 Earn rewards after completing sessions</li>
+        <li>💡 Random motivational quotes to keep you going</li>
+        <li>🎯 Simple and clean interface for maximum focus</li>
+      </ul>
+    </div>
+
+    <!-- Start Session Button -->
+    <a href="tool.html" class="btn">Start Focus Session</a>
+  </div>
+
+  <script>
+    // Random motivational quotes in English
+    const mainQuotes = [
+      "🚀 Welcome to Focus Time! Get ready for unstoppable productivity!",
+      "🌟 Every second of focus brings you closer to success!",
+      "💡 Studying is not a burden, it's a chance to excel!",
+      "🔥 Focus now, reap the rewards later!",
+      "🎯 Make every minute count, success is ahead!",
+      "📖 Your time is precious, focus and harvest the fruits of your effort!"
+    ];
+    const mainQuoteElement = document.getElementById("mainQuote");
+    mainQuoteElement.textContent = mainQuotes[Math.floor(Math.random() * mainQuotes.length)];
+  </script>
+
+</body>
+</html>

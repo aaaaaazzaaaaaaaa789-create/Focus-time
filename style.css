@@ -1,0 +1,106 @@
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f4f6f8, #e6e0f8);
+}
+
+/* ================= MAIN CONTAINER ================= */
+.main-container {
+  max-width: 700px;
+  margin: 60px auto;
+  background: white;
+  padding: 50px 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* ================= HEADINGS ================= */
+h1 {
+  color: #6a0dad;
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #550a8d;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+/* ================= INFO BOX ================= */
+.info-box {
+  background: #f8f4ff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  color: #333;
+  font-size: 16px;
+}
+
+/* ================= MOTIVATION BOX ================= */
+.main-motivation {
+  background: #e6d9f7;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #550a8d;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ================= FEATURES BOX ================= */
+.features-box {
+  background: #f4f0ff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.features-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.features-box li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 15px 30px;
+  background: linear-gradient(135deg, #6a0dad, #550a8d);
+  color: white;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 800px) {
+  .main-container {
+    margin: 40px 20px;
+    padding: 40px 20px;
+  }
+
+  h1 { font-size: 32px; }
+  h2 { font-size: 20px; }
+  .main-motivation, .info-box, .features-box { font-size: 15px; }
+  .btn { font-size: 16px; padding: 12px 25px; }
+}

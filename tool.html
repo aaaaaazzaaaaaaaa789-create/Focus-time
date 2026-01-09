@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deep Focus - Session</title>
+  <link rel="stylesheet" href="tool.css">
+</head>
+<body>
+
+  <div class="tool-container">
+    <h1>Deep Focus Session</h1>
+    <p class="subtitle">Focus for your chosen time and earn your reward!</p>
+
+    <!-- Motivation Box before starting -->
+    <div class="motivation-box">
+      <p id="motivation">💡 Focus now and get the best productivity!</p>
+    </div>
+
+    <!-- Set session duration -->
+    <label for="goalMinutes">Set session (minutes):</label>
+    <input type="number" id="goalMinutes" min="1" placeholder="25">
+
+    <!-- Timer and buttons -->
+    <div class="timer">
+      <div id="time">00:00</div>
+      <div class="button-group">
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+      </div>
+    </div>
+
+    <!-- Session text and reward -->
+    <div id="reward"></div>
+    <div id="sessions">Sessions Completed: 0</div>
+
+    <!-- Go to Reward button appears only after natural end -->
+    <a href="reward.html" id="goReward" class="btn" style="display:none;">Go to Reward</a>
+
+    <!-- Back to Home button -->
+    <a href="index.html" id="backHome" class="btn">Back to Home</a>
+  </div>
+
+  <script src="tool.js"></script>
+</body>
+</html>
